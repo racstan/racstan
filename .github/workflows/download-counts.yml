@@ -1,7 +1,7 @@
 name: Download counts
 
 on:
-  # Refresh every day so the lifetime download badges and the Progressor video link stay current
+  # Refresh every day so the lifetime download badges, the total and the Progressor video link stay current
   schedule: [{ cron: "37 4 * * *" }]
   workflow_dispatch:
 
@@ -13,8 +13,11 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+
       - name: Update download counts and the Progressor video link
-        run: .github/scripts/download-counts.sh
+        run: node .github/scripts/download-counts.mjs
 
       - name: Commit if changed
         run: |

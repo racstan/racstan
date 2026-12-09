@@ -5,6 +5,10 @@
 </p>
 
 <p align="center">
+  <a href="#downloads"><img alt="Total downloads" src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fracstan%2Fracstan%2Fmain%2Fprofile%2Fdownloads%2Ftotal.json&label=total%20downloads&color=C9A24A&style=for-the-badge&logo=github&logoColor=white"></a>
+</p>
+
+<p align="center">
   <a href="https://store.kde.org/p/2360152/"><img alt="KDE AI Chat downloads" src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fracstan%2Fracstan%2Fmain%2Fprofile%2Fdownloads%2Fkde-ai-chat.json&label=KDE%20AI%20Chat%20downloads&color=1D99F3&style=for-the-badge&logo=kde&logoColor=white"></a>
   <a href="https://obsidian.md/plugins?id=ai-scheduler"><img alt="AI Scheduler downloads" src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fobsidianmd%2Fobsidian-releases%2Fmaster%2Fcommunity-plugin-stats.json&query=%24%5B%22ai-scheduler%22%5D.downloads&label=AI%20Scheduler%20downloads&color=7C3AED&style=for-the-badge&logo=obsidian&logoColor=white"></a>
   <a href="https://www.npmjs.com/package/progressor-mcp"><img alt="progressor-mcp downloads" src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fracstan%2Fracstan%2Fmain%2Fprofile%2Fdownloads%2Fprogressor-mcp.json&label=progressor-mcp%20downloads&color=CB3837&style=for-the-badge&logo=npm&logoColor=white"></a>
@@ -182,6 +186,24 @@ An AI-assisted app for writing, planning and producing books. You write and the 
 Stack: Laravel 13, Inertia 2, React 19 + TypeScript, Tailwind + shadcn/ui, MySQL, Laravel Reverb, Laravel AI SDK.
 
 </details>
+
+## Downloads
+
+Lifetime downloads of everything I publish, counted every day from each place it ships.
+
+| Project | Where | Downloads |
+| --- | --- | --- |
+| [KDE AI Chat](https://github.com/racstan/KDE-AI-Chat) | KDE Store | <img alt="KDE AI Chat downloads" src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fracstan%2Fracstan%2Fmain%2Fprofile%2Fdownloads%2Fkde-ai-chat.json&style=flat-square"> |
+| [AI Scheduler](https://github.com/racstan/obsidian-ai-scheduler) | Obsidian plugins | <img alt="AI Scheduler downloads" src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fracstan%2Fracstan%2Fmain%2Fprofile%2Fdownloads%2Fai-scheduler.json&style=flat-square"> |
+| [Progressor](https://github.com/racstan/progressor-mcp) | npm, Docker Hub, GHCR | <img alt="Progressor downloads" src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fracstan%2Fracstan%2Fmain%2Fprofile%2Fdownloads%2Fprogressor-mcp.json&style=flat-square"> |
+| [Dejafix](https://github.com/racstan/dejafix) | npm, Docker Hub, GHCR | <img alt="Dejafix downloads" src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fracstan%2Fracstan%2Fmain%2Fprofile%2Fdownloads%2Fdejafix.json&style=flat-square"> |
+| [gitea-pulse](https://github.com/racstan/gitea-pulse) | npm, Docker Hub, GHCR | <img alt="gitea-pulse downloads" src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fracstan%2Fracstan%2Fmain%2Fprofile%2Fdownloads%2Fgitea-pulse.json&style=flat-square"> |
+| [aiusagemcp](https://github.com/racstan/aiusagemcp) | npm, Docker Hub, GHCR | <img alt="aiusagemcp downloads" src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fracstan%2Fracstan%2Fmain%2Fprofile%2Fdownloads%2Faiusagemcp.json&style=flat-square"> |
+| [opencode-freellmapi](https://github.com/racstan/opencode-freellmapi) | npm | <img alt="opencode-freellmapi downloads" src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fracstan%2Fracstan%2Fmain%2Fprofile%2Fdownloads%2Fopencode-freellmapi.json&style=flat-square"> |
+| [antigravity-updater](https://github.com/racstan/antigravity-updater) | npm | <img alt="antigravity-updater downloads" src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fracstan%2Fracstan%2Fmain%2Fprofile%2Fdownloads%2Fantigravity-updater.json&style=flat-square"> |
+| [hastejev](https://github.com/racstan/hastejev) | PyPI | <img alt="hastejev downloads" src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fracstan%2Fracstan%2Fmain%2Fprofile%2Fdownloads%2Fhastejev.json&style=flat-square"> |
+| [didilang](https://github.com/racstan/didilang) | npm | <img alt="didilang downloads" src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fracstan%2Fracstan%2Fmain%2Fprofile%2Fdownloads%2Fdidilang.json&style=flat-square"> |
+| **Total** | | <img alt="Total downloads" src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fracstan%2Fracstan%2Fmain%2Fprofile%2Fdownloads%2Ftotal.json&color=C9A24A&style=flat-square"> |
 
 ## Tech I work with
 
