@@ -1,16 +1,16 @@
 {
-  "asOf": "2026-12-14",
-  "total": 20319,
+  "asOf": "2026-12-16",
+  "total": 20708,
   "counts": {
-    "kde-ai-chat": 2468,
-    "ai-scheduler": 1123,
-    "progressor-mcp": 10437,
-    "dejafix": 1358,
-    "gitea-pulse": 666,
-    "aiusagemcp": 731,
-    "opencode-freellmapi": 672,
-    "antigravity-updater": 1035,
-    "hastejev": 657,
+    "kde-ai-chat": 2484,
+    "ai-scheduler": 1126,
+    "progressor-mcp": 10631,
+    "dejafix": 1423,
+    "gitea-pulse": 685,
+    "aiusagemcp": 767,
+    "opencode-freellmapi": 696,
+    "antigravity-updater": 1062,
+    "hastejev": 662,
     "didilang": 1172
   }
 }
