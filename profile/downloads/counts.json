@@ -1,16 +1,16 @@
 {
-  "asOf": "2026-12-16",
-  "total": 20813,
+  "asOf": "2026-12-17",
+  "total": 20840,
   "counts": {
-    "kde-ai-chat": 2494,
-    "ai-scheduler": 1126,
+    "kde-ai-chat": 2500,
+    "ai-scheduler": 1133,
     "progressor-mcp": 10675,
-    "dejafix": 1432,
+    "dejafix": 1439,
     "gitea-pulse": 693,
     "aiusagemcp": 781,
     "opencode-freellmapi": 706,
     "antigravity-updater": 1063,
-    "hastejev": 671,
+    "hastejev": 678,
     "didilang": 1172
   }
 }
