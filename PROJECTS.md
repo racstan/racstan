@@ -254,7 +254,7 @@ Tutorials and demos of my projects go up on [YouTube](https://www.youtube.com/@r
 
 <p align="center">
   <a href="mailto:asthanarachit@gmail.com"><img alt="Email" src="https://img.shields.io/badge/email-asthanarachit%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white"></a>
-  <a href="https://rachitasthana.netlify.app"><img alt="Website" src="https://img.shields.io/badge/website-rachitasthana.netlify.app-00C7B7?style=flat-square&logo=netlify&logoColor=white"></a>
+  <a href="https://racstan.dev"><img alt="Website" src="https://img.shields.io/badge/website-rachitasthana.netlify.app-00C7B7?style=flat-square&logo=netlify&logoColor=white"></a>
   <a href="https://www.youtube.com/@rastanid"><img alt="YouTube" src="https://img.shields.io/badge/YouTube-@rastanid-FF0000?style=flat-square&logo=youtube&logoColor=white"></a>
   <a href="https://linktr.ee/rachitasthana"><img alt="Linktree" src="https://img.shields.io/badge/Linktree-rachitasthana-43E55E?style=flat-square&logo=linktree&logoColor=black"></a>
   <a href="https://huggingface.co/noffy"><img alt="Hugging Face" src="https://img.shields.io/badge/Hugging%20Face-noffy-FFD21E?style=flat-square&logo=huggingface&logoColor=black"></a>
