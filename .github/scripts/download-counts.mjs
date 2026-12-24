@@ -1,10 +1,10 @@
 // Lifetime download counts for everything published, written to profile/downloads/:
-//   - <name>.json: a shields.io endpoint file per product (the README badges),
+//   - <name>.json: a shields.io endpoint file per product (the PROJECTS.md badges),
 //   - total.json: the same for the sum of all products,
 //   - counts.json: exact numbers by product, read by racstan.pages.dev at build time.
 // A product counts every place it ships (npm, Docker Hub, GHCR, PyPI, KDE Store, Obsidian).
 // A source that fails keeps that product's previous count, so a badge never breaks or drops to zero.
-// Also keeps the Progressor video link in README.md in step with the progressor-mcp README.
+// Also keeps the Progressor video link in PROJECTS.md in step with the progressor-mcp README.
 import { readFile, writeFile, mkdir } from "node:fs/promises";
 
 const out = "profile/downloads";
@@ -106,8 +106,8 @@ try {
   const vid = /youtu\.be\/([A-Za-z0-9_-]{11})/.exec(readme)?.[1];
   const mins = /Watch the (\d+)-minute video/.exec(readme)?.[1];
   if (!vid || !mins) throw new Error("not found");
-  const own = await readFile("README.md", "utf8");
-  await writeFile("README.md", own.replace(/\[\d+-min video\]\(https:\/\/youtu\.be\/[A-Za-z0-9_-]+\)/, `[${mins}-min video](https://youtu.be/${vid})`));
+  const own = await readFile("PROJECTS.md", "utf8");
+  await writeFile("PROJECTS.md", own.replace(/\[\d+-min video\]\(https:\/\/youtu\.be\/[A-Za-z0-9_-]+\)/, `[${mins}-min video](https://youtu.be/${vid})`));
   console.log(`progressor video: ${mins} min, ${vid}`);
 } catch (error) {
   console.log(`progressor video: ${error.message}; keeping the current link`);

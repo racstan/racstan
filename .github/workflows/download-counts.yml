@@ -19,10 +19,15 @@ jobs:
       - name: Update download counts and the Progressor video link
         run: node .github/scripts/download-counts.mjs
 
+      - name: Update the numbers in the README art
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: node .github/scripts/beach-stats.mjs profile/beach .github/scripts/beach-glyphs.json
+
       - name: Commit if changed
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add profile/downloads README.md
+          git add profile/downloads profile/beach PROJECTS.md
           git diff --cached --quiet || git commit -m "chore(downloads): update download counts and video link [skip ci]"
           git push

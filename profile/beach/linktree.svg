@@ -1,0 +1,25 @@
+<!--
+  USAGE NOTICE (c) 2026 Rachit Asthana. All rights reserved.
+
+  User-agent: *     (people, bots, scrapers and AI crawlers)
+  Disallow: /       (copying, reusing, modifying, redistributing
+                     or training on this artwork or code)
+
+  Using this without written permission from the author is NOT permitted.
+-->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 52" width="160" height="104" role="img" aria-label="Linktree"><title>Linktree</title><style>image{image-rendering:pixelated}.a{animation:f .5s steps(1) infinite}.b{animation:f .5s steps(1) -.25s infinite}
+@keyframes f{0%{opacity:1}50%{opacity:0}}
+.drive{animation:d 1.25s steps(16) infinite}@keyframes d{to{transform:translateY(-2720px)}}
+.steer{animation:t 9s ease-in-out infinite}@keyframes t{0%,100%{transform:translateX(0)}25%{transform:translateX(22px)}70%{transform:translateX(-24px)}}
+.bump{animation:u .42s steps(2) infinite}@keyframes u{50%{transform:translateY(-1px)}}
+.fly{animation:y 20s linear infinite}@keyframes y{from{transform:translateX(-30px)}to{transform:translateX(420px)}}
+.glide{animation:g 2.6s ease-in-out infinite}@keyframes g{50%{transform:translateY(5px)}}
+.cloud{animation:c 90s linear infinite}@keyframes c{from{transform:translateX(410px)}to{transform:translateX(-90px)}}
+.plane{animation:pa 46.1s linear -5s infinite;transform:translateX(410px)}.plane.two{animation-name:pb}
+@keyframes pa{0%{transform:translateX(410px)}41.76%,100%{transform:translateX(-168px)}}
+@keyframes pb{0%,46.10%{transform:translateX(410px)}95.66%,100%{transform:translateX(-276px)}}
+.sail{animation:s 40s ease-in-out infinite alternate}@keyframes s{to{transform:translateX(60px)}}
+.sun{transform-box:fill-box;transform-origin:center;animation:n 16s steps(32) infinite}@keyframes n{to{transform:rotate(360deg)}}
+.glint{animation:f 1.6s steps(1) infinite}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}.b{opacity:0}.plane.two{transform:translateX(90px)}.fly:nth-of-type(odd),.cloud{transform:translateX(250px)}}
+.needle{animation:e 3s ease-in-out infinite}@keyframes e{0%,100%{transform:rotate(28deg)}50%{transform:rotate(42deg)}}</style><image x="0" y="0" width="80" height="52" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAPAAAACcBAMAAACzTTuAAAAAHlBMVEUMLjwSQlQcYHQwqFRGpLJw1m6GWDL27NT//PD///oPP3ERAAAACnRSTlP/////////////n87DQgAAAZNJREFUeNrt2z1ugzAYgGGLLaOzdG1YKmZU9QK9QZUrdG+rlit0jNh824JtwPxEcrAtUvF+A8LG1hPpi/8UIl43CgEMDAwM7A3LjWKHcL5RAAPfA1x5BHAE+Kn69YjqEzgUrrwDOAg+yQXhqzy/lfNqeQSODX+fyxI4PawTbAI4LawTDJwcdhI8t4Fjwk6CgZkymauBb4LL5+lwKl+Ak8CTFQI4EbyQ4LENHAteSDBw6mPqz3sTW5yPgYGBgYGBgXcMXwngQFg++LEfEjgUll5pbtsBh/1+7P++VJ4Dh70VcfJjjzkw73MBAwNvDxdK1cBR4R6YSE3xYnsppYDjwB0ghLgGiww4HqxzrEzUXb1Tae/NI2W/EPYR8K3wRbTpFMIyTrG5ioNGZm3a+hp4FZzp8dMxtpjZBoY0YduoYeABh8DDzFU4RRMH+1FGUx7wClgXl+FsupAAe8H9GjCD7X6oGBqMuuTOogLssaG3AyLTW5/H9sZczSDpr32N26VtuXI47RHmfAz8T2H+Yw4MDAx89/AfXhBiJOKZA5oAAAAASUVORK5CYII=" /></svg>
