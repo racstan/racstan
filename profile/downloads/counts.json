@@ -1,11 +1,11 @@
 {
   "asOf": "2026-12-24",
-  "total": 23249,
+  "total": 23276,
   "counts": {
-    "kde-ai-chat": 2668,
+    "kde-ai-chat": 2684,
     "ai-scheduler": 1177,
-    "progressor-mcp": 12305,
-    "dejafix": 1639,
+    "progressor-mcp": 12307,
+    "dejafix": 1648,
     "gitea-pulse": 785,
     "aiusagemcp": 886,
     "opencode-freellmapi": 778,
